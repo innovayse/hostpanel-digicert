@@ -35,10 +35,17 @@ public static class DigiCertCsr
         }
 
         var text = pem.Trim();
-        var isOneBlock = text.StartsWith(Header, StringComparison.Ordinal)
+        var isOneBlock = text.Length >= Header.Length + Footer.Length
+            && text.StartsWith(Header, StringComparison.Ordinal)
             && text.EndsWith(Footer, StringComparison.Ordinal)
             && text.IndexOf(Header, 1, StringComparison.Ordinal) < 0;
         if (!isOneBlock)
+        {
+            return null;
+        }
+
+        var body = text[Header.Length..^Footer.Length];
+        if (!body.All(character => char.IsWhiteSpace(character) || IsBase64Character(character)))
         {
             return null;
         }
