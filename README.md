@@ -97,6 +97,17 @@ are not documented.
   so the record stays apart from other TXT records of the zone apex.
 - The validation status words include `unapproved` (from the reference example) besides the glossary words.
 
+## Brand assets
+
+The plugin icon, the cover and the screenshots show the official DigiCert logo, unaltered: the file
+`https://www.digicert.com/content/dam/dcg/logos/digicert-logo-blue.svg`, which DigiCert lists in the logo downloads of its
+press kits page (`https://www.digicert.com/news/press-kits`). The design sources in `design/` use its path data character
+for character inside a group whose `transform` only sets position and size, and the cover and the screenshots are
+rendered from them at 1600 by 1000 (`design/digicert-icon.svg` is the source of the 512 by 512 icon). The settings and
+order screens are mock-ups of this plugin's own Hostpanel screens. `BrandAssetsTests` pins the path data. The DigiCert
+name and logo belong to DigiCert and are used here only to identify the service this plugin connects to; they are not
+licensed under this repository's license.
+
 ## Building and testing
 
 Build and test inside the dev containers, with the repository's `.editorconfig` in the build:

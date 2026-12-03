@@ -8,6 +8,7 @@
   "type": "Provisioning",
   "category": "Hosting / Provisioning",
   "color": "#0174c3",
+  "icon": "assets/icon.png",
   "tags": ["ssl", "tls", "certificates", "provisioning", "digicert"],
   "entryPoint": "Innovayse.Hostpanel.Plugins.DigiCert.Application.DigiCertProvisioningProvider",
   "sdkVersion": "1.0",
