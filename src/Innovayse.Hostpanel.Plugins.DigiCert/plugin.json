@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 2,
+  "id": "digicert",
+  "name": "DigiCert",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "TLS certificates from DigiCert CertCentral: product and price catalogue, order with a CSR and a domain validation method (email, HTTP file, CNAME or DNS TXT), validation status with the steps for the client, download of the certificate and chain, reissue, renew, cancel and revoke. Only the CSR is ever sent; a private key never reaches the plugin.",
+  "type": "Provisioning",
+  "category": "Hosting / Provisioning",
+  "color": "#0174c3",
+  "tags": ["ssl", "tls", "certificates", "provisioning", "digicert"],
+  "entryPoint": "Innovayse.Hostpanel.Plugins.DigiCert.Application.DigiCertProvisioningProvider",
+  "sdkVersion": "1.0",
+  "license": "Proprietary",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-digicert#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-digicert/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "capabilities": [
+    "certificate",
+    "certificateRevoke"
+  ],
+  "serverModules": [
+    "digicert"
+  ],
+  "settings": []
+}
