@@ -150,9 +150,7 @@ public sealed class DigiCertDomainRulesTests
     [Fact]
     public void Csr_RefusesNonBase64Body()
     {
-        const string text = "-----BEGIN CERTIFICATE REQUEST-----
-hello world, not base64!
------END CERTIFICATE REQUEST-----";
+        const string text = "-----BEGIN CERTIFICATE REQUEST-----\nhello world, not base64!\n-----END CERTIFICATE REQUEST-----";
 
         Assert.Null(DigiCertCsr.TryFlatten(text));
     }
