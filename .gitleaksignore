@@ -1,0 +1,5 @@
+# gitleaks false positives, reviewed: test fixtures with synthetic or documented sample values, PEM marker strings, format samples and character alphabets. No live credential.
+341f2714fca8730fc2733cabe72c720de30650a3:tests/Innovayse.Hostpanel.Plugins.DigiCert.Tests/Domain/DigiCertDomainRulesTests.cs:private-key:132
+62ac4a279454649885169fac69822582038d5af5:tests/Innovayse.Hostpanel.Plugins.DigiCert.Tests/Domain/DigiCertDomainRulesTests.cs:private-key:132
+fe9bcf82d3c01aac48bb47a6531a4eeed2a6792f:tests/Innovayse.Hostpanel.Plugins.DigiCert.Tests/Domain/DigiCertDomainRulesTests.cs:private-key:132
+fe9bcf82d3c01aac48bb47a6531a4eeed2a6792f:tests/Innovayse.Hostpanel.Plugins.DigiCert.Tests/Support/ProviderHarness.cs:generic-api-key:15
